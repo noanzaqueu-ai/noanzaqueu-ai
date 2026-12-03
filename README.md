@@ -1,50 +1,35 @@
-<h1 data-importer="text" align="left">About Me 👨‍💻</h1>
+# Hi, I'm Zaqueu Noan 👋
 
-#
+I'm an Information Systems student from Porto Velho, Brazil, passionate about software engineering and continuous learning. Here you'll find projects and experiments that reflect my growth as a developer.
 
-<h4 data-importer="text" align="left">My name is Zaqueu Noan, I am 19 years old, and I am just beginning my journey into the world of technology. I have always been driven by a desire to learn, and I am currently starting my studies in Information Systems — a field I am truly passionate about. I look forward to continuous learning. This GitHub repository will showcase my development and the evolution of my code throughout this journey.</h4>
+## Technologies I work with
 
-#
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40" height="40" alt="AngularJS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="40" height="40" alt="Android" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
+</p>
 
-<h1 data-importer="text" align="left">I code with</h1>
+## Featured projects
 
-###
+- [Library REST API](https://github.com/noanzaqueu-ai/API-Rest---Python) — A Python API for managing books, users and loans, built with Flask, SQLAlchemy and SQLite.
+- [Order delivery system](https://github.com/noanzaqueu-ai/entrega-pedidos-grupo2) — A group project in C# applying lists, queues, searching and sorting to order management.
+- [Sorting algorithms](https://github.com/noanzaqueu-ai/Sort-Algorithms) — A collection of 22 sorting algorithms implemented in C#.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-</div>
+## GitHub stats
 
-
-###
-<br clear="both">
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/noanzaqueu-ai/noanzaqueu-ai/main/profile/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/noanzaqueu-ai/noanzaqueu-ai/main/profile/top-langs.svg" height="150" alt="languages graph"  />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/noanzaqueu-ai/noanzaqueu-ai/main/profile/stats.svg" height="150" alt="GitHub statistics" />
+  <img src="https://raw.githubusercontent.com/noanzaqueu-ai/noanzaqueu-ai/main/profile/top-langs.svg" height="150" alt="Most used languages" />
+</p>
